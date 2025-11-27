@@ -1,0 +1,41 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+main
+*.exe
+*.out
+*.app
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Core dumps
+core
+core.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+
+# Build directories
+build/
+dist/
+bin/
+obj/
+
+# Valgrind output
+vgcore.*
+*.log
